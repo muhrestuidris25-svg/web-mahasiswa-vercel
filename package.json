@@ -1,0 +1,6 @@
+{
+  "name": "web-mahasiswa-vercel",
+  "dependencies": {
+    "pg": "^8.13.0"
+  }
+}
